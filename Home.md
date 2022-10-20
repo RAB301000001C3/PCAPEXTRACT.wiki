@@ -1,7 +1,7 @@
 # QUICK START
 
 * Create a directory where the PCAPEXTRACT.zip file will be extracted
-* Allow execution on tool by running: sudo chmod +x pcapextract
+* Allow execution on tool by running: chmod +x pcapextract
 * Execute the tool by running: ./pcapextract
 * wait and see the magic ;)
 * All the output will be saved as a .txt file
